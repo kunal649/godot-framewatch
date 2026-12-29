@@ -9,7 +9,7 @@ sources = Glob("src/*.cpp")
 
 # Build a shared library (.dll on Windows) directly into demo/bin/
 library = env.SharedLibrary(
-    "demo/bin/libhitchscope{}{}".format(env["suffix"], env["SHLIBSUFFIX"]),
+    "demo/bin/framewatch{}{}".format(env["suffix"], env["SHLIBSUFFIX"]),
     source=sources,
 )
 
