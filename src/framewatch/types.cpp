@@ -3,3 +3,13 @@
 
 using namespace godot; 
 
+void Framewatch::_ready() {
+    UtilityFunctions::print("FrameWatch Initialized"); 
+};
+
+void Framewatch::_process(double p_delta){
+    if (frame_count_ % 60 == 0) {
+        UtilityFunctions::print(&p_delta); 
+    }
+    frame_count_++; 
+};

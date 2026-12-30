@@ -9,9 +9,10 @@ class Framewatch : public Node {
     GDCLASS(Framewatch, Node); 
 
 protected:
+    int64_t frame_count_ = 0; 
     static void bind_methods() {}; 
 
 public:
-    virtual void _ready() override {}; 
-    virtual void _process(double p_delta) override {}; 
+    virtual void _ready() override; 
+    virtual void _process(double p_delta) override; 
 }; 
