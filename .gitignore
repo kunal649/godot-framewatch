@@ -1,4 +1,16 @@
 .vscode
+
+# build
+.sconsign.dblite
+compile_commands.json
+*.obj
+*.dll
+*.lib
+*.exp
+
+# self
 preq.md
 test.cpp
 docs/godot_main_loop.md
+docs/scons_helper.md
+docs/task.md
