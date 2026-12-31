@@ -5,7 +5,7 @@ import sys
 env = SConscript("godot-cpp/SConstruct")
 
 env.Append(CPPPATH=["src/"])
-sources = Glob("src/*.cpp")
+sources = Glob("src/*.cpp") + Glob("src/framewatch/*.cpp")
 
 # Build a shared library (.dll on Windows) directly into demo/bin/
 library = env.SharedLibrary(
