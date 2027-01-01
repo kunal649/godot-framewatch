@@ -10,7 +10,7 @@ using Clock = std::chrono::steady_clock;
 class Framewatch : public Node {
     GDCLASS(Framewatch, Node); 
 
-    int64_t unsigned frame_count_ = 0; 
+    int64_t frametick_per_sec = 0; 
     Clock::time_point last_tick{}; 
     bool initialized_ = false; 
 

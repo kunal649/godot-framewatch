@@ -47,4 +47,6 @@ void Framewatch::_process(double p_delta){
         " delta_draw_compiles=", delta_draw_compiles
         );
     }
+    
+    ++frametick_per_sec; 
 };

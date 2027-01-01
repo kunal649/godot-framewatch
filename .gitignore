@@ -7,7 +7,9 @@ compile_commands.json
 *.dll
 *.lib
 *.exp
-project.godot
+*.uid
+demo/.godot
+!demo/project.godot
 
 # self
 preq.md
